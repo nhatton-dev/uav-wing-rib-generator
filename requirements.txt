@@ -1,0 +1,9 @@
+numpy
+matplotlib
+trimesh[easy]
+scipy
+manifold3d
+shapely
+pyvista
+PySide6
+pyvistaqt
